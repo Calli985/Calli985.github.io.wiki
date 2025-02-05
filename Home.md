@@ -1,5 +1,3 @@
 
+https://github.com/user-attachments/assets/40ac99b4-ba99-45bc-83a5-9dae56266469
 
-https://github.com/user-attachments/assets/5334ace9-23cc-4bd8-b986-45c3d436631d
-
-Welcome to the Calli985.github.io wiki!
